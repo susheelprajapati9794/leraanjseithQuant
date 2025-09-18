@@ -1,0 +1,52 @@
+div{
+    background-color: rgb(90, 58, 170);
+    border-radius: 30px;
+text-align: center;
+    min-height: auto;
+    max-width: auto;
+   
+
+}
+form{
+    text-decoration: solid;
+   text-align: center;
+   border-radius: 20px;
+   text-decoration: aqua;
+   
+
+}
+
+input{
+    border-radius: 30px;
+    color: blue;
+  width: 200px;
+  height: 40px;
+    text-align: center;
+    font-weight: 1000;
+    border-color: rgb(180, 103, 9);
+    border-color: brown;
+    -moz-box-pack: end;
+}
+
+ textarea{
+    font-size: xx-small;
+border-radius: 7px;
+height: 50px;
+width: 300px;
+}
+label{
+   
+    font-weight: 600;
+    box-sizing: var(25px);
+
+}
+button{
+   background-color: blue;
+   color: aliceblue;
+   box-sizing: unset;
+   box-shadow: 20cm;
+   font: optional;
+   font-size: 25px;
+   font-weight: bold;
+   font-family: sans-serif;
+}
